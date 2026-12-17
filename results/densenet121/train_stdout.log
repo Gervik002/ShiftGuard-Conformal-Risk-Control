@@ -1,0 +1,27 @@
+2026-12-17 12:58:15,753 data train (78468, 128, 128) val (11219, 128, 128) test (22433, 128, 128) | RAM used 74.7%
+2026-12-17 12:58:25,012 Loading pretrained weights from Hugging Face hub (timm/densenet121.ra_in1k)
+2026-12-17 12:58:25,410 HTTP Request: HEAD https://huggingface.co/timm/densenet121.ra_in1k/resolve/main/model.safetensors "HTTP/1.1 200 OK"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-17 12:58:25,410 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\USER\Downloads\Research\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\USER\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+2026-12-17 12:58:25,765 HTTP Request: GET https://huggingface.co/api/models/timm/densenet121.ra_in1k/xet-read-token/92007b6200e0b4a4fe68cb4e3947022a928aaaae "HTTP/1.1 200 OK"
+C:\Users\USER\Downloads\Research\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\USER\.cache\huggingface\hub\models--timm--densenet121.ra_in1k. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+2026-12-17 12:58:30,324 [timm/densenet121.ra_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-17 12:58:30,498 Missing keys (classifier.weight, classifier.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-17 13:00:55,739 {"epoch": 0, "loss": 0.24006979628109038, "val_auroc": 0.7736552387793577, "sec": 145.1906533241272, "ram_pct": 83.1, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:02:01,672 {"epoch": 1, "loss": 0.15451359256591532, "val_auroc": 0.79634954859913, "sec": 65.80249452590942, "ram_pct": 83.2, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:03:07,675 {"epoch": 2, "loss": 0.14833839981532604, "val_auroc": 0.800299997474414, "sec": 65.9126832485199, "ram_pct": 83.9, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:04:13,635 {"epoch": 3, "loss": 0.14243677003251398, "val_auroc": 0.8121850658555909, "sec": 65.86020016670227, "ram_pct": 80.9, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:05:20,093 {"epoch": 4, "loss": 0.1352788950476133, "val_auroc": 0.8111946496340646, "sec": 66.35154342651367, "ram_pct": 80.6, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:06:26,088 {"epoch": 5, "loss": 0.12943817472137012, "val_auroc": 0.8099987171925249, "sec": 65.99142718315125, "ram_pct": 80.7, "gpu_mem_gb": 4.978110976}
+2026-12-17 13:06:57,944 source test mean AUROC 0.8095
+2026-12-17 13:07:04,281 T1_rural_tele test mean AUROC 0.7723
+2026-12-17 13:07:10,636 T2_portable_icu test mean AUROC 0.7851
+2026-12-17 13:07:16,930 T3_mild test mean AUROC 0.8024
+2026-12-17 13:07:23,469 T4_extreme_photo test mean AUROC 0.7227
+2026-12-17 13:07:29,074 clean test mean AUROC 0.8147
+2026-12-17 13:08:03,751 saved C:\Users\USER\Downloads\Research\01_Radiologi_ShiftGuard-CXR\results\densenet121\outputs.npz
