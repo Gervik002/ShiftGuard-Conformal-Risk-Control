@@ -1,0 +1,12 @@
+# Large datasets and trained artifacts (not tracked)
+data/
+results/*/model.pt
+results/*/outputs.npz
+
+# Report is kept local and not published in this repo
+report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
