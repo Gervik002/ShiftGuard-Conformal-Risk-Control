@@ -1,0 +1,26 @@
+2026-12-17 12:40:05,500 data train (78468, 128, 128) val (11219, 128, 128) test (22433, 128, 128) | RAM used 69.7%
+2026-12-17 12:40:16,970 Loading pretrained weights from Hugging Face hub (timm/convnext_tiny.in12k_ft_in1k)
+2026-12-17 12:40:17,359 HTTP Request: HEAD https://huggingface.co/timm/convnext_tiny.in12k_ft_in1k/resolve/main/model.safetensors "HTTP/1.1 200 OK"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-17 12:40:17,359 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-17 12:40:17,364 [timm/convnext_tiny.in12k_ft_in1k] Safe alternative available for 'pytorch_model.bin' (as 'model.safetensors'). Loading weights using safetensors.
+2026-12-17 12:40:17,384 Missing keys (head.fc.weight, head.fc.bias) discovered while loading pretrained weights. This is expected if model is being adapted.
+2026-12-17 12:41:53,507 {"epoch": 0, "loss": 0.17034655023019815, "val_auroc": 0.7822885936661892, "sec": 96.08598589897156, "ram_pct": 79.3, "gpu_mem_gb": 5.20906496}
+2026-12-17 12:42:55,896 {"epoch": 1, "loss": 0.15498348140745724, "val_auroc": 0.807066362386494, "sec": 62.28954887390137, "ram_pct": 83.8, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:44:07,773 {"epoch": 2, "loss": 0.14967069479516823, "val_auroc": 0.8126901336270189, "sec": 71.76583671569824, "ram_pct": 83.8, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:45:18,910 {"epoch": 3, "loss": 0.1457384204640863, "val_auroc": 0.8184917163479095, "sec": 71.0388126373291, "ram_pct": 82.0, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:46:30,202 {"epoch": 4, "loss": 0.14111383578954279, "val_auroc": 0.8149674286965597, "sec": 71.18836164474487, "ram_pct": 81.9, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:47:41,435 {"epoch": 5, "loss": 0.13465082216369775, "val_auroc": 0.8120181362884873, "sec": 71.23077297210693, "ram_pct": 81.8, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:48:52,770 {"epoch": 6, "loss": 0.125331262439538, "val_auroc": 0.808787926641304, "sec": 71.33277106285095, "ram_pct": 76.8, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:50:04,142 {"epoch": 7, "loss": 0.11031338739015928, "val_auroc": 0.7898199569800909, "sec": 71.37248826026917, "ram_pct": 76.9, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:51:15,371 {"epoch": 8, "loss": 0.08860102960107571, "val_auroc": 0.7571762444522943, "sec": 71.2252037525177, "ram_pct": 77.3, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:52:26,477 {"epoch": 9, "loss": 0.06541245888317, "val_auroc": 0.7491158170602702, "sec": 71.10379958152771, "ram_pct": 77.2, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:53:37,824 {"epoch": 10, "loss": 0.050753119287687255, "val_auroc": 0.7450090487508592, "sec": 71.34676718711853, "ram_pct": 77.4, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:54:49,168 {"epoch": 11, "loss": 0.04445669807031823, "val_auroc": 0.7434915332835332, "sec": 71.34298038482666, "ram_pct": 77.2, "gpu_mem_gb": 5.209327104}
+2026-12-17 12:55:16,274 source test mean AUROC 0.8129
+2026-12-17 12:55:22,376 T1_rural_tele test mean AUROC 0.7830
+2026-12-17 12:55:28,159 T2_portable_icu test mean AUROC 0.7895
+2026-12-17 12:55:33,922 T3_mild test mean AUROC 0.8063
+2026-12-17 12:55:40,283 T4_extreme_photo test mean AUROC 0.7485
+2026-12-17 12:55:45,675 clean test mean AUROC 0.8170
+2026-12-17 12:55:52,810 saved C:\Users\USER\Downloads\Research\01_Radiologi_ShiftGuard-CXR\results\convnext_tiny\outputs.npz
